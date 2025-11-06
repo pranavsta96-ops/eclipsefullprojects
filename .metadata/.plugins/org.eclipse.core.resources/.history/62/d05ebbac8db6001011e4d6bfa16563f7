@@ -1,0 +1,51 @@
+package testBase;
+
+import java.time.Duration;
+
+import org.apache.commons.lang3.RandomStringUtils;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.annotations.AfterClass;
+import org.testng.annotations.BeforeClass;
+
+public class BaseClass {
+
+	public WebDriver driver;
+	
+	@BeforeClass
+	public void Setup()
+	{
+		driver = new ChromeDriver();
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+		driver.get("https://petstore.octoperf.com/actions/Catalog.action");
+		driver.manage().window().maximize();
+		
+	}
+	
+	@AfterClass
+	public void tearDown()
+	{
+		driver.close();
+	}
+	
+	public String randomUserName()
+	{
+		String generartedAlp =RandomStringUtils.insecure().nextAlphabetic(5);
+		String generatedNum =RandomStringUtils.insecure().nextAlphanumeric(3);
+		return(generartedAlp+generatedNum);
+	}
+	
+	public String randomPassword()
+	{
+		String generatedAlp=RandomStringUtils.insecure().nextAlphabetic(4);
+		String generatedNum =RandomStringUtils.insecure().nextAlphanumeric(4);
+		return(generatedAlp+"@"+generatedNum);
+	}
+	
+	public String randomNumber()
+	{
+		String generatedNum=RandomStringUtils.insecure().nextNumeric(10);
+		return(generatedNum);
+	}
+	
+}

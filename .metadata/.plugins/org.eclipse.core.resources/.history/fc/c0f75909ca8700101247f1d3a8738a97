@@ -1,0 +1,79 @@
+package day9;
+
+public class StringMethodsInJava {
+
+	public static void main(String[] args) {
+
+		String s = "Welcome";
+		
+		/*String s= new String ("Welcome");
+		
+		System.out.println(s); */
+		
+		// Length()= returns length of the string 
+		
+		/*String s= "Welcome";
+		
+       //method-1 to define length 
+		
+		//int i = s.length();
+		
+		//System.out.println(i);
+	      
+	   //Method-2 to define length 
+		
+		System.out.println(s.length()); */
+		
+		//Concate()= use to join strings
+		
+		String a= "Welcome";
+		String b= " to java";
+		String c= " Programming";
+		
+		//System.out.println(a+b);
+		
+	    // System.out.println(a+b+c);
+		
+		//System.out.println(a.concat(b).concat(c));
+		//System.out.println(a+b.concat(c));
+		//System.out.println("Welcome" + "to java".concat(c));
+		
+		//Trim()= remove spaces left and right side
+		
+		s= "    Welcome  ";
+		
+		System.out.println("Before triming length:" + s.length());
+		
+	  String  s1= s.trim();
+	  
+	  System.out.println("After Trimming Length:" + s1.length());
+		
+		
+		
+		
+	
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+	}
+
+}

@@ -1,0 +1,19 @@
+package Array_Assignments;
+
+public class A {
+	
+	void sum(int a, int b)
+	{
+		System.out.println();
+	}
+
+	public static void main(String[] args) {
+		
+		A obj = new A();
+		
+		obj.sum(10, 20);
+		
+
+	}
+
+}

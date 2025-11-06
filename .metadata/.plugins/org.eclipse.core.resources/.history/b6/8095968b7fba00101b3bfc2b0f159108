@@ -1,0 +1,55 @@
+package stepDefinitions;
+
+import org.junit.Assert;
+import org.openqa.selenium.WebDriver;
+
+import factory.BaseClass;
+import io.cucumber.java.en.Given;
+import io.cucumber.java.en.Then;
+import io.cucumber.java.en.When;
+import pageObjects.HomePage;
+import pageObjects.LoginPage;
+import pageObjects.MyAccountPage;
+
+public class LoginSteps {
+
+	WebDriver driver;
+	HomePage hp;
+	LoginPage lp;
+	MyAccountPage macc;
+	
+	@Given("the user navigates to the login page")
+	public void userNavigatesLoginPage()
+	{
+		BaseClass.getLogger().info("Go to My Account---> Click on Login");
+		hp= new HomePage(BaseClass.getDriver());
+		
+		hp.clickMyAccount();
+		hp.clickLogin();
+	}
+	
+	@When("user enters email as {string} and password as {string}")
+	public void userEntersCredentials(String email, String pwd)
+	{
+		BaseClass.getLogger().info("Entering Email and Password");
+		lp = new LoginPage(BaseClass.getDriver());
+		lp.SetEmail(email);
+		lp.SetPassword(pwd);
+	}
+	
+	@When("the user clicks on the login button")
+	public void clickOnLoginButton() 
+	{
+		lp.clickLogin();
+		BaseClass.getLogger().info("Clicked on Login Button");
+	}
+	
+	@Then("the user should be redirected to the My Account Page")
+	public void userNavigatesMyAccountPage()
+	{
+		macc = new MyAccountPage(BaseClass.getDriver());
+		boolean targetpage =macc.isMyAccountPageExists();
+		
+		Assert.assertEquals(targetpage, true);
+	}
+}

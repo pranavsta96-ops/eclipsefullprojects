@@ -1,0 +1,120 @@
+package day9;
+
+public class StringMethodsInJava {
+
+	public static void main(String[] args) {
+
+		String s = "Welcome";
+		
+		/*String s= new String ("Welcome");
+		
+		System.out.println(s); */
+		
+		// Length()= returns length of the string 
+		
+		/*String s= "Welcome";
+		
+       //method-1 to define length 
+		
+		//int i = s.length();
+		
+		//System.out.println(i);
+	      
+	   //Method-2 to define length 
+		
+		System.out.println(s.length()); */
+		
+		
+		
+		
+		
+		//Concate()= use to join strings
+		
+		String a= "Welcome";
+		String b= " to java";
+		String c= " Programming";
+		
+		//System.out.println(a+b);
+		
+	    // System.out.println(a+b+c);
+		
+		//System.out.println(a.concat(b).concat(c));
+		//System.out.println(a+b.concat(c));
+		//System.out.println("Welcome" + "to java".concat(c));
+		
+		
+		
+		
+		//Trim()= remove spaces left and right side
+		
+		/*s= "    Welcome  ";
+		
+		System.out.println("Before triming length:" + s.length());
+		
+	  String  s1= s.trim();
+	  
+	  System.out.println("After Trimming Length:" + s1.length()); */
+		
+		
+		
+	  
+	  //CharAT()= Returns a character based on index 
+		
+	s = "Welcome";
+	
+	System.out.println(s.charAt(3));
+	
+	
+	//Contains()= returns true/false 
+	
+	//Checking the string is the part of main string 
+	
+	System.out.println(s.contains("Wel"));  //-- this should retun the true value 
+	
+	System.out.println(s.contains("Come"));  //-- this should return the false value 
+	
+	System.out.println(s.contains("come")); //-- this should retuns the true value 
+	
+	
+	
+	//equals(), equalsIgnorecase()--- compare the strings and retun true or false value 
+	
+	String s1= "Welcome";
+	String s2= "Welcome";
+	
+	System.out.println(s1.equals(s2));
+	
+	
+	
+	  
+	  
+		
+		
+		
+		
+	
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+	}
+
+}

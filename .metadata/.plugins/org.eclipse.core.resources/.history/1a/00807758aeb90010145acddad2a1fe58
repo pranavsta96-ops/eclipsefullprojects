@@ -1,0 +1,33 @@
+package testCases;
+
+import java.util.Properties;
+
+import org.testng.annotations.Test;
+
+import pageObjects.HomePage;
+import pageObjects.LoginPage;
+import pageObjects.SearchPage;
+import testBase.BaseClass;
+
+public class TC004_SearchTest extends BaseClass {
+
+	public Properties p;
+	
+	@Test
+	public void searchBox()
+	{
+		HomePage hp = new HomePage(driver);
+		hp.clickMyAccount();
+		hp.clickLogin();
+		
+		LoginPage lp = new LoginPage(driver);
+		lp.SetEmail(p.getProperty("email"));
+		lp.SetPassword(p.getProperty("password"));
+		lp.clickLogin();
+		
+		SearchPage sp = new SearchPage(driver);
+		sp.setQuantity(p.getProperty("search"));
+		
+	}
+	
+}

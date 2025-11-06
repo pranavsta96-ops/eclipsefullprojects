@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?><testrun name="TestRunner" project="opencart_cucumber" tests="3" started="3" failures="0" errors="3" ignored="0">
+  <testsuite name="testRunner.TestRunner" time="0.694">
+    <testsuite name="Login Data Driven with Excel" time="0.694">
+      <testcase name="Login Data Driven Excel #1" classname="Login Data Driven with Excel" time="0.681">
+        <error>java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.SearchContext.findElement(org.openqa.selenium.By)" because "this.searchContext" is null&#13;
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)&#13;
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)&#13;
+	at jdk.proxy2/jdk.proxy2.$Proxy34.click(Unknown Source)&#13;
+	at pageObjects.HomePage.clickMyAccount(HomePage.java:25)&#13;
+	at stepDefinitions.LoginSteps.user_navigate_to_login_page(LoginSteps.java:33)&#13;
+	at ✽.the user navigates to login page(file:///C:/Automation/My%20WorkSpace/opencart_cucumber/./Features/LoginDDTExcel.feature:4)&#13;
+&#13;
+</error>
+      </testcase>
+      <testcase name="Login Data Driven Excel #2" classname="Login Data Driven with Excel" time="0.005">
+        <error>java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.SearchContext.findElement(org.openqa.selenium.By)" because "this.searchContext" is null&#13;
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)&#13;
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)&#13;
+	at jdk.proxy2/jdk.proxy2.$Proxy34.click(Unknown Source)&#13;
+	at pageObjects.HomePage.clickMyAccount(HomePage.java:25)&#13;
+	at stepDefinitions.LoginSteps.user_navigate_to_login_page(LoginSteps.java:33)&#13;
+	at ✽.the user navigates to login page(file:///C:/Automation/My%20WorkSpace/opencart_cucumber/./Features/LoginDDTExcel.feature:4)&#13;
+&#13;
+</error>
+      </testcase>
+      <testcase name="Login Data Driven Excel #3" classname="Login Data Driven with Excel" time="0.006">
+        <error>java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.SearchContext.findElement(org.openqa.selenium.By)" because "this.searchContext" is null&#13;
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)&#13;
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)&#13;
+	at jdk.proxy2/jdk.proxy2.$Proxy34.click(Unknown Source)&#13;
+	at pageObjects.HomePage.clickMyAccount(HomePage.java:25)&#13;
+	at stepDefinitions.LoginSteps.user_navigate_to_login_page(LoginSteps.java:33)&#13;
+	at ✽.the user navigates to login page(file:///C:/Automation/My%20WorkSpace/opencart_cucumber/./Features/LoginDDTExcel.feature:4)&#13;
+&#13;
+</error>
+      </testcase>
+    </testsuite>
+  </testsuite>
+</testrun>

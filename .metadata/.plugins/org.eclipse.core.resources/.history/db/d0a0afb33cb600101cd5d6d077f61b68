@@ -1,0 +1,40 @@
+package testCases;
+
+import org.testng.Assert;
+import org.testng.annotations.Test;
+
+import pageObjects.AccountRegistrationPage;
+import pageObjects.HomePage;
+import testBase.BaseClass;
+
+public class TC001_AccountRegistrationTest extends BaseClass {
+
+	
+	@Test
+	public void verify_account_registration() throws InterruptedException
+	{
+		HomePage hp = new HomePage(driver);
+		hp.clickMyAccount();
+		hp.clickRegister();
+		
+		String password = randomAlphaNumeric();  //store because to set pwd and confirm pwd same 
+		AccountRegistrationPage regpage = new AccountRegistrationPage(driver);
+		regpage.setFirstName(randomString().toUpperCase());
+		regpage.setLastName(randomString().toUpperCase());
+		regpage.setEmail(randomString().toLowerCase()+ "@gmail.com"); //randomly generated the email 
+		regpage.setTelephone(randomNumber());
+		Thread.sleep(2000);
+		regpage.setPassword(password);
+		regpage.setConfirmPassword(password);
+		regpage.setPrivacyPolicy();
+		regpage.clickContinue();
+		
+		String confmsg =regpage.getConfirmationMsg();
+		Assert.assertEquals(confmsg, "Your Account Has Been Created!");
+		
+		Thread.sleep(2000);
+		
+		
+		
+	}
+}

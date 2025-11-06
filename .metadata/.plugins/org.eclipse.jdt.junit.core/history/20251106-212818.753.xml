@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><testrun name="TestRunner" project="opencart_cucumber" tests="3" started="3" failures="0" errors="0" ignored="0">
+  <testsuite name="testRunner.TestRunner" time="26.631">
+    <testsuite name="Login Data Driven with Excel" time="26.631">
+      <testcase name="Login Data Driven Excel #1" classname="Login Data Driven with Excel" time="10.365"/>
+      <testcase name="Login Data Driven Excel #2" classname="Login Data Driven with Excel" time="3.236"/>
+      <testcase name="Login Data Driven Excel #3" classname="Login Data Driven with Excel" time="13.03"/>
+    </testsuite>
+  </testsuite>
+</testrun>

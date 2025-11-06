@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="STADSuit">
+
+	  <listeners>
+	  <listener class-name="STADAssignment_AutomationExercise" />
+	</listeners>
+	
+	
+  <test thread-count="5" name="Functional">
+    <classes>
+      <class name="STADAssignment_AutomationExercise.TC1_RegisterUser"/>
+      <class name="STADAssignment_AutomationExercise.TC2_LoginWithCorrectCredentials"/>
+    </classes>
+  </test> <!-- Functional -->
+</suite> <!-- STADSuit -->

@@ -1,0 +1,22 @@
+Feature: Login with Valid Credentials 
+
+	Scenario: Sucessful Login with Valid Credentials 
+		Given the user navigates to the login page
+		When  user enters email as "pranav1@yopmail.com" and password as "Abcd@1234"
+		And the user clicks on the login button 
+		Then the user should be redirected to the My Account Page 
+		
+		
+	Scenario Outline: Log in Data Driven
+		Given the user navigates to login page 
+		When user enters email as "<email>" and password as "<password>"
+		And the user clicks on the login button 
+		Then the user should be redirected to the MyAccount page
+		
+		Examples:
+			|email     			  |password|
+			|dummy1@yopmail.com   |Abcd@1234|
+			|dummy2@yopmail.com	  |Abcd@1234|
+		
+		
+

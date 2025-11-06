@@ -1,0 +1,50 @@
+package STADAssignment_AutomationExercise;
+
+import java.time.Duration;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.Assert;
+import org.testng.annotations.AfterClass;
+import org.testng.annotations.BeforeClass;
+import org.testng.annotations.Test;
+
+public class TC2_LoginWithCorrectCredentials {
+
+WebDriver driver;
+	
+	@BeforeClass
+	void launchbrowser()
+	{
+		driver = new ChromeDriver();
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+		driver.get("https://automationexercise.com/");
+		driver.manage().window().maximize();
+	}
+	
+	@Test
+	void loginwithvalidcredentials() throws InterruptedException
+	{
+		System.out.println("Homepage validation status:- ");
+		Assert.assertEquals(driver.getCurrentUrl(), "https://automationexercise.com/");
+		driver.findElement(By.xpath("//a[normalize-space()='Signup / Login']")).click();
+		
+		Assert.assertTrue(driver.findElement(By.xpath("//h2[normalize-space()='Login to your account']")).isDisplayed());
+		
+		driver.findElement(By.xpath("//input[@data-qa='login-email']")).sendKeys("dummy100@yopmail.com");
+		driver.findElement(By.xpath("//input[@placeholder='Password']")).sendKeys("Abcd@1234");
+		driver.findElement(By.xpath("//button[normalize-space()='Login']")).click();
+		
+		Assert.assertTrue(driver.findElement(By.xpath("//button[normalize-space()='Login']")).isDisplayed());
+		Thread.sleep(2000);
+				
+	}
+	
+	@AfterClass
+	void windup()
+	{
+		driver.close();
+	}
+}
